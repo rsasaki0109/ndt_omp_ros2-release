@@ -1,0 +1,12 @@
+Source: ros-humble-ndt-omp-ros2
+Section: misc
+Priority: optional
+Maintainer: "Ryohei Sasaki" <rsasaki0109@gmail.com>
+Build-Depends: debhelper (>= 9.0.0), libpcl-dev, ros-humble-ament-cmake, ros-humble-ament-cmake-gtest <!nocheck>, ros-humble-rclcpp, ros-humble-ros-workspace
+Homepage: https://github.com/rsasaki0109/ndt_omp_ros2#readme
+Standards-Version: 3.9.2
+
+Package: ros-humble-ndt-omp-ros2
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, libpcl-dev, ros-humble-rclcpp, ros-humble-ros-workspace
+Description: OpenMP boosted NDT and GICP algorithms (ROS 2 port)
