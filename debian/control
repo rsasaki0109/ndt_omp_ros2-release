@@ -1,0 +1,12 @@
+Source: ros-jazzy-ndt-omp-ros2
+Section: misc
+Priority: optional
+Maintainer: "Ryohei Sasaki" <rsasaki0109@gmail.com>
+Build-Depends: debhelper (>= 9.0.0), libpcl-dev, ros-jazzy-ament-cmake, ros-jazzy-ament-cmake-gtest <!nocheck>, ros-jazzy-rclcpp, ros-jazzy-ros-workspace
+Homepage: https://github.com/rsasaki0109/ndt_omp_ros2#readme
+Standards-Version: 3.9.2
+
+Package: ros-jazzy-ndt-omp-ros2
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, libpcl-dev, ros-jazzy-rclcpp, ros-jazzy-ros-workspace
+Description: OpenMP boosted NDT and GICP algorithms (ROS 2 port)
